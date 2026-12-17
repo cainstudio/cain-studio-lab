@@ -1,0 +1,16 @@
+{
+  "name": "Fewest coins: does planning beat taking the largest coin?",
+  "question": "Does a system that works out smaller amounts first solve more tasks than random tries with the same work limit?",
+  "tasks": "tasks.jsonl",
+  "systems": {
+    "random-tries": {"command": ["python3", "guess.py"], "generation": 0},
+    "largest-first": {"command": ["python3", "greedy.py"], "generation": 0},
+    "table": {"command": ["python3", "table.py"], "generation": 1, "parent": "largest-first"}
+  },
+  "seeds": [1, 2, 3, 4, 5, 6],
+  "budget": 300,
+  "timeout_seconds": 10,
+  "compare": {"system": "table", "baseline": "random-tries", "pass_mark_points": 10},
+  "files": ["greedy.py", "guess.py", "table.py"],
+  "hidden": ["make_tasks.py"]
+}
