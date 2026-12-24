@@ -1,6 +1,6 @@
 # CAIN Studio Lab (preview)
 
-> **On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.** The certificates cover the audited releases, not this repository. The library and overall certificates are not granted yet. [Result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_7.md)
+> **On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.** The certificates cover the audited releases, not this repository. The library and overall certificates are not granted yet. [Result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_8.md)
 
 **Find out whether a change really made your AI system better, and export proof that others can check.**
 
