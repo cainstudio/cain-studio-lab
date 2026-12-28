@@ -1,6 +1,6 @@
 # CAIN Studio Lab (preview)
 
-> **CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and Darla Brown, have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established. The certificates cover the audited releases, not this repository. Result and limits
+> **CAIN-42's work is real, and its open studies reproduce.** That is the finding of Scan 14 by Grokbot, an external AI auditor working at our request, on December 28, 2026. Overall verdict: **QUALIFIED**. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they could not be audited. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0.
 
 **Find out whether a change really made your AI system better, and export proof that others can check.**
 
